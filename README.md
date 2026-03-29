@@ -18,7 +18,7 @@ A set of composable [Cursor](https://cursor.sh) Agent Skills for building intera
 ### Option A: Install all skills
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/cursor-skills.git /tmp/cursor-skills
+git clone https://github.com/PH13917403910/cursor-skills.git /tmp/cursor-skills
 cp -r /tmp/cursor-skills/*/ ~/.cursor/skills/
 rm -rf /tmp/cursor-skills
 ```
@@ -26,7 +26,7 @@ rm -rf /tmp/cursor-skills
 ### Option B: Install individual skills
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/cursor-skills.git /tmp/cursor-skills
+git clone https://github.com/PH13917403910/cursor-skills.git /tmp/cursor-skills
 cp -r /tmp/cursor-skills/dark-glass-ui ~/.cursor/skills/
 rm -rf /tmp/cursor-skills
 ```
