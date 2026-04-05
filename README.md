@@ -6,6 +6,7 @@ A set of composable [Cursor](https://cursor.sh) Agent Skills for building intera
 
 | Skill | Description |
 |-------|-------------|
+| **[auto-webdev](https://github.com/PH13917403910/auto-webdev)** | Autonomous website development protocol inspired by [Karpathy's Autoresearch](https://github.com/karpathy/autoresearch) — agent builds entire projects from a single `requirements.md` |
 | **nextjs-app-scaffold** | Next.js App Router + TypeScript + Tailwind v4 project scaffolding with optional custom server |
 | **realtime-state-sync** | Socket.io three-layer architecture for multi-client real-time state synchronization |
 | **dark-glass-ui** | Dark glassmorphism design system with design tokens, frosted glass cards, and accessibility |
@@ -45,6 +46,7 @@ Once installed to `~/.cursor/skills/`, Cursor automatically discovers and applie
 
 **Automatic trigger examples:**
 
+- "Build this project from requirements.md" → triggers `auto-webdev`
 - "Create a new Next.js project" → triggers `nextjs-app-scaffold`
 - "Add real-time sync" → triggers `realtime-state-sync`
 - "Make it look like frosted glass" → triggers `dark-glass-ui`
